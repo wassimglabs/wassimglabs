@@ -4,7 +4,29 @@ Backend and data platform engineer in Tunis. I build systems for businesses that
 
 ## What I am building
 
-**Solven** is a multi tenant SaaS ERP wrapping Odoo 19 Community for Tunisian SMEs. NestJS microservices for the gateway, auth, analytics and AI. Next.js frontend in English, French and Arabic with RTL. PostgreSQL and Redis for the platform, ClickHouse for per tenant analytics, Bull queues for provisioning, billing and ETL. CRM and Sales are productized today, in beta with early testers. The code is private while it is a commercial product. The live site is public: https://solven-xi.vercel.app/en
+![Solven. Less chasing. More selling. Customers and sales in one place.](assets/solven-merged-thumbnail.png)
+
+*Real Solven Customers screens, with invented demo customers.*
+
+**Solven** puts customers and sales in one place for Tunisian businesses still chasing customers across WhatsApp, Excel and notebooks. CRM and Sales are productized today and in beta with early testers. There is no self serve signup yet. Onboarding is done directly with each business during the beta.
+
+The code is private while Solven is a commercial product. The live site is public: https://solven-xi.vercel.app/en
+
+Stack: TypeScript, NestJS, Next.js, React, PostgreSQL, Redis, ClickHouse, Odoo 19 Community. The web app works in English, French and Arabic, with right to left support for Arabic.
+
+| Part | Status |
+| --- | --- |
+| CRM | Built, in beta |
+| Sales, quotes and orders | Built, in beta |
+| Projects | Beta gated, not offered yet |
+| Mobile app | In development, not deployed yet |
+| Inventory, Accounting, HR, POS, Manufacturing | Planned |
+
+Built means productized and usable. Planned means not built, and nobody should buy Solven for it today.
+
+## Client work
+
+**[GROWLY](https://www.growly.tn)** is the live website of a performance marketing and creative production agency. I designed and built the whole site, from design to deployment, with Next.js and React, from October to November 2026. The code belongs to the client and stays private. The shipped site is the proof.
 
 ## How I work
 
