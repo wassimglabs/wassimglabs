@@ -26,7 +26,7 @@ Built means productized and usable. Planned means not built, and nobody should b
 
 ## Client work
 
-**[GROWLY](https://www.growly.tn)** is the live website of a performance marketing and creative production agency. I designed and built the whole site, from design to deployment, with Next.js and React, from October to November 2026. The code belongs to the client and stays private. The shipped site is the proof.
+**[GROWLY](https://www.growly.tn)** is the live website of a performance marketing and creative production agency. I designed and built the whole site, from design to deployment, with React and Vite, from October to November 2026. The code belongs to the client and stays private. The shipped site is the proof.
 
 ## How I work
 
